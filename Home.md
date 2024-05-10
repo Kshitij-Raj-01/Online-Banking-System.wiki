@@ -5,10 +5,10 @@ Welcome to the Online-Banking-System wiki!
 <br><br>
 <h2>Features</h2>
 <ul>
-    <li>It can store data</li>
-    <li>It can send message to Admin when new account created, account updated or account closed</li>
-    <li>It is secure because no one can access anyone account without account number and password</li>
-    <li>Only Admin can see anyone data with admin password</li>
+    <li>Capable of storing data</li>
+    <li>Sends a message to the Admin when a new account is created, updated, or closed</li>
+    <li>Ensures security as access to any account is restricted without the account number and password</li>
+    <li>Only the Admin can access any data with the admin password</li>
 </ul>
 <br><br>
 <h2>For SMS</h2>
@@ -23,17 +23,13 @@ Welcome to the Online-Banking-System wiki!
 <br><br>
 <h2>How to use</h2>
 <ul>
-    <li>First, Press 1 for Creating your account. </li>
-    <li>Then, fill the details and create password </li>
-    <li>After that Your account has been created. </li>
-    <li>When your your account created, admin got the message.</li>
-    <li>Now, You can do the anything that given.</li>
-    <li>You can deposit money.</li>
-    <li>You can withdraw money.</li>
-    <li>You can check your balance.</li>
-    <li>You can modify your account.</li>
-    <li>You can close your account.</li>
-    <li>For do anything you have to enter your account number and password.</li>
+    <li>Begin by selecting option 1 to create your account.</li>
+    <li>Proceed to fill in the required information and set a password.</li>
+    <li>Your account will be successfully created.</li>
+    <li>Once your account is set up, an admin will receive a notification.</li>
+    <li>Now, you are free to perform any tasks provided.</li>
+    <li>Options available include depositing money, withdrawing funds, checking your balance, modifying your account, and closing it.</li>
+    <li>To carry out any action, you must enter your account number and password.</li>
 </ul>
 <br><br>
 <h3>Roadmap of development</h3>
