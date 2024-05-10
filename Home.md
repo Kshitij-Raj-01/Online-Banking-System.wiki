@@ -13,12 +13,15 @@ Welcome to the Online-Banking-System wiki!
 <br><br>
 <h2>For SMS</h2>
 <ul>
-    <li>First, Sign up on twilio</li>
-    <li>After, Sign in, you get api key and auth token</li>
-    <li>Then you get phone number</li>
-    <li>Now install pip3 install twilio in terminal</li>
-    <li>Then Edit api key, auth token and phone number</li>
-    <li>And Run the code</li>
+    <li>Begin by signing up on Twilio</li>
+    <li>Once signed in, obtain the API key and authentication token</li>
+    <li>Proceed to acquire a phone number</li>
+    <li>Install "twilio" by typing "pip3 install twilio" in the terminal</li>
+    <li>Update the API key, authentication token, and phone number</li>
+    <li>Finally, run the code</li>
+    <li>After completing the steps mentioned above, you will be well on your way to integrating Twilio's services into your project. By following these 
+    instructions, you have laid the foundation for sending and receiving messages, making calls, and much more using the Twilio API. Remember to explore 
+    the various functionalities and features that Twilio offers to enhance your communication capabilities.</li>
 </ul>
 <br><br>
 <h2>How to use</h2>
