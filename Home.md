@@ -37,18 +37,20 @@ Welcome to the Online-Banking-System wiki!
 <br><br>
 <h3>Roadmap of development</h3>
 <ul>
-    <li>First, You need to learn python</li>
-    <li>Now, You have to install and import the given module</li>
-    <li>Then get some basic information about the modules and their important function and methods</li>
-    <li>Now, make the basic function you want to implement in your program</li>
-    <li>For making the function, you have to good in problem solving and critical thinking</li>
-    <li>Now, through this you make the basic online-banking-system without messaging</li>
-    <li>Now, For adding messaging system, you need to follow the below</li>
-    <li>First, Register on Twilio</li>
-    <li>After verifying email and number, you get api key and auth_token and phone number</li>
-    <li>Now, Edit the api key, auth_token and number in code.</li>
-    <li>Then, run pip3 install twilio in terminal.</li>
-    <li>Then write the code for sms</li>
+    <li>To begin, acquire proficiency in Python.</li>
+    <li>Next, proceed to install and import the specified module.</li>
+    <li>Then, familiarize yourself with the modules, focusing on their significant functions and methods.</li>
+    <li>Develop the fundamental function you intend to incorporate into your program.</li>
+    <li>Proficiency in problem-solving and critical thinking is essential for creating the function.</li>
+    <li>Subsequently, use this knowledge to create a basic online banking system without messaging.</li>
+    <li>To integrate a messaging system, follow the steps below:</li>
+    <ul>
+        <li>Initially, sign up on Twilio.</li>
+        <li>Upon email and number verification, obtain the API key, auth token, and phone number.</li>
+        <li>Update the code with the API key, auth token, and number.</li>
+        <li>Execute "pip3 install twilio" in the terminal.</li>
+        <li>Proceed to write the code for sending SMS messages.</li>
+    </ul>
 </ul>
 <br><br>
 <h3>Library Used</h3>
